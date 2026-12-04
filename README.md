@@ -34,3 +34,6 @@ Este repositorio contiene el diseño relacional normalizado hasta la **Cuarta Fo
   * Se descompuso la relación ternaria en dos tablas asociativas binarias independientes:
     1. **`Inscripciones`** (`EstudianteID`, `CursoID`): registra qué estudiantes cursan qué materias.
     2. **`AsignacionesDocentes`** (`CursoID`, `ProfesorID`): registra qué profesores imparten qué materias.
+   
+
+    link diagrama: https://drawsql.app/draw?t=4f335ed3-4945-437e-8a79-ff49c54bd8bc&view=1
